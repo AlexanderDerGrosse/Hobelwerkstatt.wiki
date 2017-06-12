@@ -1,0 +1,2 @@
+- Wie soll das Projekt abgeben werden?
+  - Sollen alle eine eigene Mappe abgeben? Sollen alle einen speziellen Teil vom gesamten Projekt abgeben? Oder alle die gleiche Mappe abgeben?
